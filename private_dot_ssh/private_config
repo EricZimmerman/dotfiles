@@ -1,3 +1,9 @@
+# Own key, not the 1Password agent: hc reconnects in the background and cannot wait for an approval
+Host devops
+	IdentityAgent none
+	IdentityFile ~/.ssh/id_ed25519_devops
+	IdentitiesOnly yes
+
 Host *
 	IdentityAgent ~/.1password/agent.sock
     	SetEnv TERM=xterm-256color
